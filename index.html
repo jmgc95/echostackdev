@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="EchoStackDev – Independent Android developer creating clean, useful mobile applications." />
+  <meta name="author" content="EchoStackDev" />
+  <title>EchoStackDev – Android Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Animated background particles -->
+  <canvas id="bg-canvas" aria-hidden="true"></canvas>
+
+  <!-- Navigation -->
+  <header class="header">
+    <div class="container nav-container">
+      <a href="#home" class="logo" aria-label="EchoStackDev Home">
+        <span class="logo-mark">ES</span>
+        <span class="logo-text">EchoStackDev</span>
+      </a>
+      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav" id="main-nav">
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#apps">Apps</a></li>
+          <li><a href="#contact">Contact</a></li>
+          <li><a href="#privacy">Privacy</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section id="home" class="hero">
+      <div class="container hero-content">
+        <div class="hero-badge animate-in">Independent Android Developer</div>
+        <h1 class="hero-title animate-in">
+          Building useful apps<br />
+          <span class="gradient-text">one stack at a time</span>
+        </h1>
+        <p class="hero-subtitle animate-in">
+          EchoStackDev creates clean, focused Android applications designed for real everyday needs.
+        </p>
+        <div class="hero-cta animate-in">
+          <a href="#apps" class="btn btn-primary">View Apps</a>
+          <a href="#contact" class="btn btn-outline">Get in Touch</a>
+        </div>
+      </div>
+      <div class="scroll-indicator" aria-hidden="true">
+        <span></span>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="section about">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-label">About</span>
+          <h2 class="section-title">Who is EchoStackDev?</h2>
+        </div>
+        <div class="about-grid">
+          <div class="about-card glass">
+            <div class="about-icon">📱</div>
+            <h3>Android Focused</h3>
+            <p>Specializing in native Android development with modern tooling and clean architecture.</p>
+          </div>
+          <div class="about-card glass">
+            <div class="about-icon">✨</div>
+            <h3>User-Centric</h3>
+            <p>Every app is designed around real problems and a smooth, distraction-free experience.</p>
+          </div>
+          <div class="about-card glass">
+            <div class="about-icon">🔒</div>
+            <h3>Privacy Minded</h3>
+            <p>Respect for user data is built into the design of every application we release.</p>
+          </div>
+        </div>
+        <p class="about-text">
+          EchoStackDev is an independent developer brand dedicated to shipping practical Android apps.
+          We believe in simple interfaces, reliable performance, and transparent practices.
+        </p>
+      </div>
+    </section>
+
+    <!-- Apps -->
+    <section id="apps" class="section apps">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-label">Portfolio</span>
+          <h2 class="section-title">Applications</h2>
+          <p class="section-desc">Apps published under the EchoStackDev developer account on Google Play.</p>
+        </div>
+        <div class="apps-grid">
+          <article class="app-card glass">
+            <div class="app-icon-placeholder">A</div>
+            <h3>Coming Soon</h3>
+            <p>New applications are in development. Check back or visit the Play Store listing for updates.</p>
+            <span class="app-status">In Development</span>
+          </article>
+          <article class="app-card glass">
+            <div class="app-icon-placeholder">B</div>
+            <h3>More Apps</h3>
+            <p>Additional tools and utilities will be released under this developer brand.</p>
+            <span class="app-status">Planned</span>
+          </article>
+        </div>
+        <p class="apps-note">
+          Find all published apps on the
+          <a href="https://play.google.com/store/apps/developer?id=EchoStackDev" target="_blank" rel="noopener noreferrer">
+            Google Play Store
+          </a>.
+        </p>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section contact">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-label">Contact</span>
+          <h2 class="section-title">Get in Touch</h2>
+          <p class="section-desc">Questions, feedback, or support requests? Reach out anytime.</p>
+        </div>
+        <div class="contact-card glass">
+          <div class="contact-item">
+            <div class="contact-icon">✉️</div>
+            <div>
+              <h3>Email</h3>
+              <a href="mailto:support@echostackdev.com">support@echostackdev.com</a>
+              <p class="contact-hint">Preferred contact method for support and inquiries.</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon">🌐</div>
+            <div>
+              <h3>Developer</h3>
+              <p>EchoStackDev</p>
+              <p class="contact-hint">Independent Android developer.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Privacy Policy -->
+    <section id="privacy" class="section privacy">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-label">Legal</span>
+          <h2 class="section-title">Privacy Policy</h2>
+          <p class="section-desc">Last updated: August 2026</p>
+        </div>
+        <div class="privacy-content glass">
+          <h3>1. Introduction</h3>
+          <p>
+            EchoStackDev (“we”, “us”, or “our”) respects your privacy. This Privacy Policy explains how information
+            is collected, used, and protected when you use applications published under the EchoStackDev developer account
+            on Google Play.
+          </p>
+
+          <h3>2. Information We Collect</h3>
+          <p>
+            Most of our applications do not require you to create an account. Depending on the specific app, we may collect:
+          </p>
+          <ul>
+            <li>Anonymous usage statistics (e.g., crash reports) to improve stability.</li>
+            <li>Device information necessary for the app to function (e.g., Android version).</li>
+            <li>Data you voluntarily provide if you contact us for support.</li>
+          </ul>
+          <p>
+            We do not sell personal information. Individual app listings on Google Play may contain additional details
+            specific to that application.
+          </p>
+
+          <h3>3. How We Use Information</h3>
+          <p>Collected data is used solely to:</p>
+          <ul>
+            <li>Operate and improve our applications.</li>
+            <li>Respond to support requests.</li>
+            <li>Analyze anonymous usage patterns to enhance user experience.</li>
+          </ul>
+
+          <h3>4. Third-Party Services</h3>
+          <p>
+            Some apps may use Google services (such as Google Play Services or Firebase) which have their own privacy policies.
+            We encourage you to review those policies.
+          </p>
+
+          <h3>5. Data Security</h3>
+          <p>
+            We take reasonable measures to protect information. However, no method of transmission over the internet
+            is 100% secure.
+          </p>
+
+          <h3>6. Children’s Privacy</h3>
+          <p>
+            Our applications are not directed at children under 13. We do not knowingly collect personal information
+            from children under 13.
+          </p>
+
+          <h3>7. Changes to This Policy</h3>
+          <p>
+            We may update this Privacy Policy from time to time. The “Last updated” date at the top will reflect changes.
+            Continued use of our apps after changes constitutes acceptance of the updated policy.
+          </p>
+
+          <h3>8. Contact Us</h3>
+          <p>
+            If you have questions about this Privacy Policy, please contact us at:
+            <a href="mailto:support@echostackdev.com">support@echostackdev.com</a>
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <div class="footer-brand">
+        <span class="logo-mark small">ES</span>
+        <span>EchoStackDev</span>
+      </div>
+      <p class="footer-copy">© <span id="year"></span> EchoStackDev. All rights reserved.</p>
+      <div class="footer-links">
+        <a href="#privacy">Privacy Policy</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
